@@ -1,0 +1,8 @@
+nltk
+spacy
+gensim
+numpy
+pandas
+scikit-learn
+torch
+transformers
